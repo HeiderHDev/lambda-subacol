@@ -1,4 +1,3 @@
-import json
 
 POPULAR_MOVIES = {
     "page": 1,
