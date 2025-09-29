@@ -1,6 +1,5 @@
 import json
 
-# Datos simulados para películas populares
 POPULAR_MOVIES = {
     "page": 1,
     "results": [
@@ -89,7 +88,6 @@ POPULAR_MOVIES = {
     "total_results": 5
 }
 
-# Datos simulados para detalles de películas (usando los mismos IDs)
 MOVIE_DETAILS = {
     1: {
         "id": 1,
@@ -101,7 +99,11 @@ MOVIE_DETAILS = {
         "vote_average": 8.8,
         "vote_count": 32000,
         "adult": False,
-        "genre_ids": [28, 878, 53],
+        "genres": [
+            {"id": 28, "name": "Action"},
+            {"id": 878, "name": "Science Fiction"},
+            {"id": 53, "name": "Thriller"}
+        ],
         "original_language": "en",
         "original_title": "Inception",
         "popularity": 100.0,
@@ -110,7 +112,33 @@ MOVIE_DETAILS = {
         "status": "Released",
         "tagline": "Your mind is the scene of the crime.",
         "budget": 160000000,
-        "revenue": 836836967
+        "revenue": 836836967,
+        "homepage": "http://www.inceptionmovie.com/",
+        "imdb_id": "tt1375666",
+        "belongs_to_collection": None,
+        "production_companies": [
+            {
+                "id": 923,
+                "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+                "name": "Legendary Pictures",
+                "origin_country": "US"
+            },
+            {
+                "id": 9996,
+                "logo_path": "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+                "name": "Syncopy",
+                "origin_country": "GB"
+            }
+        ],
+        "production_countries": [
+            {"iso_3166_1": "GB", "name": "United Kingdom"},
+            {"iso_3166_1": "US", "name": "United States of America"}
+        ],
+        "spoken_languages": [
+            {"english_name": "English", "iso_639_1": "en", "name": "English"},
+            {"english_name": "Japanese", "iso_639_1": "ja", "name": "日本語"},
+            {"english_name": "French", "iso_639_1": "fr", "name": "Français"}
+        ]
     },
     2: {
         "id": 2,
@@ -122,7 +150,11 @@ MOVIE_DETAILS = {
         "vote_average": 9.0,
         "vote_count": 28000,
         "adult": False,
-        "genre_ids": [28, 80, 18],
+        "genres": [
+            {"id": 28, "name": "Action"},
+            {"id": 80, "name": "Crime"},
+            {"id": 18, "name": "Drama"}
+        ],
         "original_language": "en",
         "original_title": "The Dark Knight",
         "popularity": 95.0,
@@ -131,7 +163,37 @@ MOVIE_DETAILS = {
         "status": "Released",
         "tagline": "Why so serious?",
         "budget": 185000000,
-        "revenue": 1004558444
+        "revenue": 1004558444,
+        "homepage": "http://www.thedarkknight.com/",
+        "imdb_id": "tt0468569",
+        "belongs_to_collection": {
+            "id": 263,
+            "name": "The Dark Knight Collection",
+            "poster_path": "/bqS2lMgGkuodIXtDILFWTSWDDpa.jpg",
+            "backdrop_path": "/xfKnH1u2y8n3RbZ7gFqIbGGlsIK.jpg"
+        },
+        "production_companies": [
+            {
+                "id": 9996,
+                "logo_path": "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+                "name": "Syncopy",
+                "origin_country": "GB"
+            },
+            {
+                "id": 9993,
+                "logo_path": "/2Tc1P3Ac8M479naPp1kYT3izLS5.png",
+                "name": "DC Entertainment",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {"iso_3166_1": "US", "name": "United States of America"},
+            {"iso_3166_1": "GB", "name": "United Kingdom"}
+        ],
+        "spoken_languages": [
+            {"english_name": "English", "iso_639_1": "en", "name": "English"},
+            {"english_name": "Mandarin", "iso_639_1": "zh", "name": "普通话"}
+        ]
     },
     3: {
         "id": 3,
@@ -143,7 +205,11 @@ MOVIE_DETAILS = {
         "vote_average": 8.6,
         "vote_count": 25000,
         "adult": False,
-        "genre_ids": [12, 18, 878],
+        "genres": [
+            {"id": 12, "name": "Adventure"},
+            {"id": 18, "name": "Drama"},
+            {"id": 878, "name": "Science Fiction"}
+        ],
         "original_language": "en",
         "original_title": "Interstellar",
         "popularity": 90.0,
@@ -152,7 +218,31 @@ MOVIE_DETAILS = {
         "status": "Released",
         "tagline": "Mankind was born on Earth. It was never meant to die here.",
         "budget": 165000000,
-        "revenue": 677471339
+        "revenue": 677471339,
+        "homepage": "http://www.interstellarmovie.net/",
+        "imdb_id": "tt0816692",
+        "belongs_to_collection": None,
+        "production_companies": [
+            {
+                "id": 9996,
+                "logo_path": "/3tvBqYsBhxWeHlu62SIJ1el93O7.png",
+                "name": "Syncopy",
+                "origin_country": "GB"
+            },
+            {
+                "id": 923,
+                "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+                "name": "Legendary Pictures",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {"iso_3166_1": "GB", "name": "United Kingdom"},
+            {"iso_3166_1": "US", "name": "United States of America"}
+        ],
+        "spoken_languages": [
+            {"english_name": "English", "iso_639_1": "en", "name": "English"}
+        ]
     },
     4: {
         "id": 4,
@@ -164,7 +254,10 @@ MOVIE_DETAILS = {
         "vote_average": 8.9,
         "vote_count": 22000,
         "adult": False,
-        "genre_ids": [53, 80],
+        "genres": [
+            {"id": 53, "name": "Thriller"},
+            {"id": 80, "name": "Crime"}
+        ],
         "original_language": "en",
         "original_title": "Pulp Fiction",
         "popularity": 85.0,
@@ -173,7 +266,32 @@ MOVIE_DETAILS = {
         "status": "Released",
         "tagline": "Just because you are a character doesn't mean you have character.",
         "budget": 8000000,
-        "revenue": 214179088
+        "revenue": 214179088,
+        "homepage": None,
+        "imdb_id": "tt0110912",
+        "belongs_to_collection": None,
+        "production_companies": [
+            {
+                "id": 14,
+                "logo_path": "/m6AHu84oZQxvq7n1rsvMNJIAsMu.png",
+                "name": "Miramax",
+                "origin_country": "US"
+            },
+            {
+                "id": 59,
+                "logo_path": None,
+                "name": "A Band Apart",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {"iso_3166_1": "US", "name": "United States of America"}
+        ],
+        "spoken_languages": [
+            {"english_name": "English", "iso_639_1": "en", "name": "English"},
+            {"english_name": "Spanish", "iso_639_1": "es", "name": "Español"},
+            {"english_name": "French", "iso_639_1": "fr", "name": "Français"}
+        ]
     },
     5: {
         "id": 5,
@@ -185,7 +303,10 @@ MOVIE_DETAILS = {
         "vote_average": 9.3,
         "vote_count": 20000,
         "adult": False,
-        "genre_ids": [18, 80],
+        "genres": [
+            {"id": 18, "name": "Drama"},
+            {"id": 80, "name": "Crime"}
+        ],
         "original_language": "en",
         "original_title": "The Shawshank Redemption",
         "popularity": 80.0,
@@ -194,6 +315,23 @@ MOVIE_DETAILS = {
         "status": "Released",
         "tagline": "Fear can hold you prisoner. Hope can set you free.",
         "budget": 25000000,
-        "revenue": 28341469
+        "revenue": 28341469,
+        "homepage": None,
+        "imdb_id": "tt0111161",
+        "belongs_to_collection": None,
+        "production_companies": [
+            {
+                "id": 97,
+                "logo_path": "/7znWcbDd4PcJzJUlSxD0Zpw9Ub5.png",
+                "name": "Castle Rock Entertainment",
+                "origin_country": "US"
+            }
+        ],
+        "production_countries": [
+            {"iso_3166_1": "US", "name": "United States of America"}
+        ],
+        "spoken_languages": [
+            {"english_name": "English", "iso_639_1": "en", "name": "English"}
+        ]
     }
 }
